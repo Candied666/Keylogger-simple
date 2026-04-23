@@ -1,0 +1,6 @@
+requirements
+
+librería keyboard
+sistema operativo windows para que funcione la función .hook
+entorno virtual venv con el comando .\venv\Scripts\activate
+para ejecutar: python .\main.py
